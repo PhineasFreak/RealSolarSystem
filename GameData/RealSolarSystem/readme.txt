@@ -61,6 +61,7 @@ Suggested mods:
     • Custom Asteroids (by Starstrider42). See the KSP forum thread for details, license and source: https://forum.kerbalspaceprogram.com/index.php?showtopic=72785
     • KerbalWind (by DaMichel and RCrockford). See the KSP forum thread for details, license and source: https://forum.kerbalspaceprogram.com/index.php?showtopic=195587
     • Not In My BackYard (by magico13 and LinuxGuruGamer). See the KSP forum thread for details, license and source: https://forum.kerbalspaceprogram.com/index.php?showtopic=178484
+    • Principia (by eggrobin and pleroy). See the GitHub repository for details, license and source: https://github.com/mockingbirdnest/Principia
     • Rational Resources (by JadeOfMaar). See the KSP forum thread for details, license and source: https://forum.kerbalspaceprogram.com/index.php?showtopic=184875
     • RealAntennas (by DRVeyl and the KSP-RO Team). See the GitHub repository for details, license and source: https://github.com/KSP-RO/RealAntennas
     • SCANsat (by DMagic and the KSPModStewards Team). See the GitHub repository for details, license and source: https://github.com/KSPModStewards/SCANsat

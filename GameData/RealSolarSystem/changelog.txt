@@ -1,4 +1,36 @@
 =================================================================================
+RealSolarSystem 1.12.5-3 for KSP 1.12.5 (2026-11-29)
+=================================================================================
+
+Changes:
+
+    • Added the launch sites Alcántara and Andøya (ported over from the official RSS version 20.0.2.0 release).
+    • Converted all loose per-CB textures into compressed Unity asset bundles.
+    • Converted all biome maps to use PNG instead of DDS file format.
+    • Updated the initial osculating elements of all bodies to use ICRF instead of BK1950 reference frame and an epoch of 1951-01-01T00:00:00 TAI for compatibility with Principia.
+    • Updated the initial state vectors of Hyperion, Proteus, Styx, Nix, Kerberos and Hydra.
+    • Updated the initial rotations and rotation periods, where applicable, of all bodies.
+    • Updated the patching process for the Mitchell-Netravali height map PQSMod to avoid possible errors with bodies with no height maps.
+    • Updated the biome maps of Miranda, Oberon and Umbriel to match their surface features and add some new biomes.
+    • Improved support for RealAntennas when used in conjunction with KSCSwitcher.
+
+Bug Fixes:
+
+    • Fixed the wrong initial osculating elements of Eris.
+    • Fixed the wrong pole declination values of Hyperion, Proteus, Styx, Nix, Kerberos and Hydra.
+    • Fixed the rotation of Uranus being prograde instead of retrograde.
+    • Fixed the wrong rotation period of Charon.
+    • Fixed the wrong osculating elements of all bodies when using TiltEm.
+    • Fixed some visual bugs on the Earth and Titan atmosphere.
+    • Fixed some visual bugs while deep underwater on Earth.
+
+Known Issues:
+
+    • Gas giants do not cast proper shadows at orbiting satellites and vessels.
+    • The KSC monolith anomaly cannot be removed (it is part of the space center mesh).
+    • The Sun has the stock yellow appearance instead of being white.
+
+=================================================================================
 RealSolarSystem 1.12.5-2 for KSP 1.12.5 (2026-10-10)
 =================================================================================
 
